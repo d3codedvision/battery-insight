@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.BatteryInsight" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">Battery Insight</string>
+
+    <string name="nav_charge">Charge</string>
+    <string name="nav_use">Use</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="title_session">Session</string>
+
+    <string name="unavailable_on_device">Unavailable on this device</string>
+    <string name="collecting_data">Collecting data. Estimates become more useful after several longer sessions.</string>
+
+    <string name="charge_status_charging">Charging</string>
+    <string name="charge_status_full">Full</string>
+    <string name="charge_status_paused">Paused</string>
+    <string name="charge_status_discharging">Discharging</string>
+    <string name="charge_status_unknown">Unknown</string>
+
+    <string name="last_session_label">Last session</string>
+    <string name="metric_current">Current</string>
+    <string name="metric_temperature">Temperature</string>
+    <string name="metric_voltage">Voltage</string>
+    <string name="charge_target_title">Charge target</string>
+    <string name="charge_alarm_toggle">Alert at target</string>
+    <string name="charge_target_value">%1$s: %2$d%%</string>
+    <string name="charge_time_to_target">Time to %1$d%%: %2$s</string>
+    <string name="charge_time_to_full">Time to full: %1$s</string>
+    <string name="charge_tip_noisy_current">Current readings can be noisy while actively charging. Screen-off charging usually gives more stable current measurements.</string>
+
+    <string name="notification_channel_monitoring">Battery monitoring</string>
+    <string name="notification_channel_alarm">Charge target alerts</string>
+    <string name="monitoring_notification_title">Battery Insight is monitoring</string>
+    <string name="monitoring_notification_text">Recording charge and discharge sessions.</string>
+    <string name="charge_target_reached_title">Charge target reached</string>
+
+    <!-- Shared value templates -->
+    <string name="common_percent">%1$d%%</string>
+    <string name="common_percent_unknown">--%</string>
+    <string name="common_metric_value">%1$s: %2$s</string>
+    <string name="common_level_range">%1$d%% → %2$s%%</string>
+    <string name="common_mah">%1$.0f mAh</string>
+    <string name="common_ma">%1$.0f mA</string>
+    <string name="common_mv">%1$d mV</string>
+    <string name="common_screen_on_off">Screen on: %1$s · Screen off: %2$s</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_save">Save</string>
+    <string name="common_unknown_value">unknown</string>
+    <string name="cd_back">Back</string>
+    <string name="common_dash">—</string>
+    <string name="cd_battery_level">Battery level %1$s</string>
+    <string name="cd_charge_target">Charge target percent, currently %1$d</string>
+    <string name="cd_dismiss_tip">Dismiss tip</string>
+    <string name="cd_more_options">More options</string>
+
+    <!-- Use screen -->
+    <string name="use_remaining_time_title">Remaining time</string>
+    <string name="use_remaining_time_requirement">" At least %1$d minutes of discharge with a noticeable level change is needed."</string>
+    <string name="use_remaining_mixed">Mixed use</string>
+    <string name="use_remaining_screen_on">Screen on</string>
+    <string name="use_remaining_screen_off">Screen off</string>
+    <string name="use_not_enough_data">not enough data yet</string>
+
+    <!-- Health screen -->
+    <string name="health_capacity_trend_title">Capacity trend</string>
+    <string name="health_capacity_trend_need_more">Capacity estimates from at least two charging sessions are needed to show a trend.</string>
+    <string name="health_capacity_trend_summary">Capacity trend, %1$d sessions, from %2$.0f to %3$.0f milliamp hours, most recent %4$.0f milliamp hours</string>
+    <string name="health_capacity_trend_selected">Selected: %1$s — %2$.0f mAh</string>
+    <string name="health_capacity_trend_tap_hint">Tap a point for its date and estimate.</string>
+    <string name="health_design_capacity_title">Design capacity</string>
+    <string name="health_design_capacity_value">%1$.0f mAh (source: %2$s)</string>
+    <string name="health_design_capacity_unset">Not set — health percentage is unavailable until a design capacity is entered.</string>
+    <string name="health_edit_design_capacity">Edit design capacity</string>
+    <string name="health_label_mah">Design capacity (mAh)</string>
+    <string name="health_label_source">Source</string>
+    <string name="health_manufacturer_spec">Manufacturer spec</string>
+    <string name="health_percent_value">%1$.0f%%</string>
+    <string name="health_percent_dash">--</string>
+    <string name="health_estimated_capacity">Estimated capacity: %1$.0f mAh</string>
+    <string name="health_confidence_insufficient">Insufficient data</string>
+    <string name="health_confidence_early">Early estimate</string>
+    <string name="health_confidence_more">More data available</string>
+    <string name="health_methodology">Capacity is inferred from charge added versus reported battery-level change across charging sessions. Individual sessions can be noisy; the figure above is a median across qualifying sessions. Capacity above 100% of design capacity can reflect manufacturing variation or device reporting, not necessarily a fault. Consider checking your device manufacturer\'s battery diagnostics for anything you are concerned about.</string>
+    <plurals name="health_based_on_sessions">
+        <item quantity="one">Based on %1$d session</item>
+        <item quantity="other">Based on %1$d sessions</item>
+    </plurals>
+
+    <!-- History screen -->
+    <string name="history_empty">No sessions match these filters, or none have been recorded yet.</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_all_time">All time</string>
+    <string name="history_filter_7_days">7 days</string>
+    <string name="history_filter_30_days">30 days</string>
+    <string name="history_filter_quality_any">Any quality</string>
+    <string name="history_filter_quality_complete">Complete only</string>
+    <string name="history_filter_quality_incomplete">Incomplete only</string>
+    <string name="history_filter_only_with_estimate">Only sessions with a capacity estimate</string>
+    <string name="history_export_csv">Export CSV</string>
+    <string name="history_export_json">Export JSON</string>
+    <string name="history_export_chooser_title">Export history</string>
+    <string name="history_session_incomplete">Incomplete session</string>
+    <string name="history_delete_session_cd">Delete session</string>
+    <string name="history_snackbar_deleted">Session deleted</string>
+    <string name="history_snackbar_undo">Undo</string>
+
+    <!-- History detail screen -->
+    <string name="history_detail_unavailable">This session is no longer available.</string>
+    <string name="history_detail_delete_button">Delete session</string>
+    <string name="history_detail_confirm_title">Delete session?</string>
+    <string name="history_detail_confirm_text">This cannot be undone.</string>
+    <string name="history_detail_session_charging">Charging session</string>
+    <string name="history_detail_session_discharging">Discharging session</string>
+    <string name="history_detail_duration">Duration: %1$s</string>
+    <string name="history_detail_amount_gained">%1$.0f mAh gained</string>
+    <string name="history_detail_amount_lost">%1$.0f mAh lost</string>
+    <string name="history_detail_incomplete">Incomplete session (%1$s)</string>
+    <string name="history_detail_chart_title">Battery level over time</string>
+    <string name="history_detail_chart_insufficient">Not enough samples were recorded for a chart.</string>
+    <string name="history_detail_chart_summary">Battery level, %1$d samples, from %2$d%% to %3$d%%</string>
+
+    <!-- Settings screen -->
+    <string name="settings_monitoring_title">Monitoring</string>
+    <string name="settings_monitoring_desc">Collects readings via a foreground service while the app is active. If Android restricts background activity for the app, collection may pause; check battery-optimization settings if this app is allowed to run unrestricted.</string>
+    <string name="settings_charge_alarm">Charge alarm</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_units_title">Units</string>
+    <string name="settings_unit_celsius">°C</string>
+    <string name="settings_unit_fahrenheit">°F</string>
+    <string name="settings_overlay_title">Overlay</string>
+    <string name="settings_overlay_desc">Shows a small draggable floating window with live battery telemetry over other apps. Requires the \"display over other apps\" system permission.</string>
+    <string name="settings_overlay_status_active">Status: Active</string>
+    <string name="settings_overlay_status_off">Status: Off</string>
+    <string name="settings_overlay_enabled">Overlay enabled</string>
+    <string name="settings_overlay_level">Battery level</string>
+    <string name="settings_tips_title">Tips</string>
+    <string name="settings_tips_show">Show tip cards</string>
+    <string name="settings_tips_restore">Restore dismissed tips</string>
+    <string name="settings_design_capacity_current">Current: %1$.0f mAh (source: %2$s)</string>
+    <string name="settings_source_label">Source (e.g. manufacturer spec, manual entry)</string>
+    <string name="settings_default_source">Manual entry</string>
+    <string name="settings_save_design_capacity">Save design capacity</string>
+    <string name="settings_data_title">Data</string>
+    <string name="settings_storage_used">Local storage used: %1$s</string>
+    <string name="settings_last_collection">Last collection: %1$s</string>
+    <string name="settings_no_data_collected">No data collected yet</string>
+    <string name="settings_delete_all_data">Delete all data</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_body">Battery percentage, current, voltage, and temperature come from Android\'s battery broadcasts where the device reports them. Capacity and health are estimated from charge added versus reported level change and can be noisy; see the Health screen for sample counts and confidence. No account, cloud sync, ads, or analytics are used.</string>
+    <string name="settings_replay_tutorial">Replay tutorial</string>
+    <string name="settings_confirm_delete_title">Delete all data?</string>
+    <string name="settings_confirm_delete_text">This removes every recorded session and cannot be undone.</string>
+    <string name="settings_overlay_permission_title">Display over other apps</string>
+    <string name="settings_overlay_permission_text">The overlay needs Android\'s \"display over other apps\" permission to show telemetry on top of other screens. You\'ll be taken to system settings to grant it.</string>
+    <string name="settings_open_settings">Open settings</string>
+    <string name="settings_kb">%1$.0f KB</string>
+    <string name="settings_mb">%1$.1f MB</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step_indicator">Step %1$d of %2$d</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_welcome_title">Welcome to Battery Insight</string>
+    <string name="onboarding_welcome_body">Readings are shown as device-reported, derived, or estimated. Estimates — like battery health — get more useful the more charging sessions this app observes; early figures may be rough. Battery Insight stores everything locally: no account, no cloud, no ads.</string>
+    <string name="onboarding_device_title">Your device</string>
+    <string name="onboarding_device_detected">Detected: %1$s %2$s</string>
+    <string name="onboarding_device_body">If you know your battery\'s rated design capacity (often on a manufacturer spec sheet), enter it below — health estimates are a comparison against this number. You can change it later in Settings.</string>
+    <string name="onboarding_capacity_label">Design capacity (mAh), optional</string>
+    <string name="onboarding_charge_alert_title">Charge alert</string>
+    <string name="onboarding_charge_alert_body">Battery Insight can notify you once charging reaches a target percentage you choose (default 80%). This needs Android\'s notification permission. The alert is optional and can be turned off anytime in Settings. Note: no app, including this one, can speed up or control your device\'s charging hardware — this is a reminder only.</string>
+    <string name="onboarding_enable_charge_alert">Enable charge alert</string>
+    <string name="onboarding_done_title">You\'re set</string>
+    <string name="onboarding_done_body">Battery Insight will start recording charge and discharge sessions now. There\'s no deep-discharge calibration step to run — just use your device normally; estimates improve with more sessions.</string>
+</resources>
